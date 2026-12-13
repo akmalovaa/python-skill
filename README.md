@@ -1,4 +1,4 @@
-# python-skill
+# Python skill
 
 A minimal [Agent Skill](https://agentskills.io) for Claude Code (and compatible runtimes) — just the essential best practices, no bloat. It sets an opinionated default stack for Python work: **uv, ruff, pyright, pydantic v2, httpx2, structlog, pytest** — plus naming rules, fail-loud error handling, and testing discipline.
 
